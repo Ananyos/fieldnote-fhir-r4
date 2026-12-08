@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="330" viewBox="0 0 1020 330" role="img" aria-label="Synthetic canonical log to projection to FHIR store to governed API and explorer">
+<rect width="1020" height="330" fill="#f6f5ef"/><g font-family="Segoe UI,Arial" fill="#183b35"><text x="32" y="50" font-size="27">From an outpatient event to a governed read</text>
+<g fill="#e1ede4" stroke="#8caf9a"><rect x="32" y="91" width="192" height="93" rx="8"/><rect x="277" y="91" width="192" height="93" rx="8"/><rect x="522" y="91" width="192" height="93" rx="8"/><rect x="767" y="91" width="215" height="93" rx="8"/></g>
+<g font-size="19"><text x="49" y="130">Canonical event log</text><text x="292" y="130">Project and resolve</text><text x="537" y="130">FHIR resource store</text><text x="782" y="130">Governed query API</text></g>
+<g font-size="14"><text x="49" y="158">20 immutable JSON events</text><text x="292" y="158">Map fields and check links</text><text x="537" y="158">4 linked resource types</text><text x="782" y="158">Check purpose and consent</text></g>
+<g font-size="30"><text x="236" y="147">→</text><text x="481" y="147">→</text><text x="726" y="147">→</text></g>
+<path d="M618 184v28h-80 M876 184v28h-55" stroke="#517969" fill="none"/><g font-size="16"><text x="430" y="244">JSON export → HL7 validator</text><text x="752" y="244">Explorer + audit log</text></g>
+<text x="32" y="295" font-size="15">Each derived record carries its source event identifier. The explorer applies the same read policy to its source view.</text></g></svg>

@@ -1,0 +1,37 @@
+{
+  "resourceType": "Observation",
+  "id": "evt-005",
+  "identifier": [
+    {
+      "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+      "value": "evt-005"
+    }
+  ],
+  "subject": {
+    "reference": "Patient/demo-01"
+  },
+  "encounter": {
+    "reference": "Encounter/evt-002"
+  },
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "2339-0",
+        "display": "Glucose [Mass/volume] in Blood"
+      }
+    ]
+  },
+  "effectiveDateTime": "2026-09-08T09:15:00+07:00",
+  "valueQuantity": {
+    "value": 103,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-09-08T09:15:00+07:00. encounter: evt-002, status: final, code: 2339-0, unit: mg/dL, value: 103. Source: evt-005.</p></div>"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "resourceType": "Patient",
+  "id": "demo-01",
+  "identifier": [
+    {
+      "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+      "value": "evt-001"
+    }
+  ],
+  "name": [
+    {
+      "text": "Participant 01"
+    }
+  ],
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Patient for demo-01 on 2026-09-01T08:00:00+07:00. alias: Participant 01. Source: evt-001.</p></div>"
+  }
+}

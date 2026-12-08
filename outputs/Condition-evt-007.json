@@ -1,0 +1,30 @@
+{
+  "resourceType": "Condition",
+  "id": "evt-007",
+  "identifier": [
+    {
+      "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+      "value": "evt-007"
+    }
+  ],
+  "subject": {
+    "reference": "Patient/demo-01"
+  },
+  "encounter": {
+    "reference": "Encounter/evt-006"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10",
+        "code": "I10",
+        "display": "Essential (primary) hypertension"
+      }
+    ]
+  },
+  "recordedDate": "2026-10-13T09:05:00+07:00",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Condition for demo-01 on 2026-10-13T09:05:00+07:00. encounter: evt-006, code: I10. Source: evt-007.</p></div>"
+  }
+}

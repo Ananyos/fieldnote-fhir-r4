@@ -1,0 +1,34 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.5, pytest-8.3.5, pluggy-1.7.0 -- <project>\.venv\Scripts\python.exe
+rootdir: <project>
+plugins: anyio-4.16.0
+collecting ... collected 20 items
+
+05_test_results/test_project.py::test_counts_and_lineage PASSED          [  5%]
+05_test_results/test_project.py::test_immutable_repeatable PASSED        [ 10%]
+05_test_results/test_project.py::test_reference_values PASSED            [ 15%]
+05_test_results/test_project.py::test_invalid_payload[status-None] PASSED [ 20%]
+05_test_results/test_project.py::test_invalid_payload[code-UNKNOWN] PASSED [ 25%]
+05_test_results/test_project.py::test_invalid_payload[unit-mg/dL] PASSED [ 30%]
+05_test_results/test_project.py::test_invalid_payload[encounter-absent] PASSED [ 35%]
+05_test_results/test_project.py::test_invalid_payload[encounter-evt-012] PASSED [ 40%]
+05_test_results/test_project.py::test_invalid_payload[systolic-value5] PASSED [ 45%]
+05_test_results/test_project.py::test_wrong_type PASSED                  [ 50%]
+05_test_results/test_project.py::test_missing_required PASSED            [ 55%]
+05_test_results/test_project.py::test_access_and_audit[headers0-401] PASSED [ 60%]
+05_test_results/test_project.py::test_access_and_audit[headers1-403] PASSED [ 65%]
+05_test_results/test_project.py::test_access_and_audit[headers2-200] PASSED [ 70%]
+05_test_results/test_project.py::test_search PASSED                      [ 75%]
+05_test_results/test_project.py::test_missing_and_empty PASSED           [ 80%]
+05_test_results/test_project.py::test_consent PASSED                     [ 85%]
+05_test_results/test_project.py::test_write_and_bad_filter PASSED        [ 90%]
+05_test_results/test_project.py::test_bundle_evidence_is_governed PASSED [ 95%]
+05_test_results/test_project.py::test_evidence_changes_and_missing_files PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\..\..\..\Documents\FHIR_R4_READ_project\.venv\Lib\site-packages\starlette\testclient.py:37
+  <project>\.venv\Lib\site-packages\starlette\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 20 passed, 1 warning in 0.75s ========================

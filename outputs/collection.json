@@ -1,0 +1,858 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/fhir/Patient/demo-01",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "demo-01",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-001"
+          }
+        ],
+        "name": [
+          {
+            "text": "Participant 01"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Patient for demo-01 on 2026-09-01T08:00:00+07:00. alias: Participant 01. Source: evt-001.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/evt-002",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "evt-002",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-002"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "status": "finished",
+        "period": {
+          "start": "2026-09-08T09:00:00+07:00"
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Encounter for demo-01 on 2026-09-08T09:00:00+07:00. status: finished, visit_class: AMB. Source: evt-002.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Condition/evt-003",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "evt-003",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-003"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-002"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "I10",
+              "display": "Essential (primary) hypertension"
+            }
+          ]
+        },
+        "recordedDate": "2026-09-08T09:05:00+07:00",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Condition for demo-01 on 2026-09-08T09:05:00+07:00. encounter: evt-002, code: I10. Source: evt-003.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-004",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-004",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-004"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-002"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-09-08T09:10:00+07:00",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 127,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 79,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-09-08T09:10:00+07:00. encounter: evt-002, status: final, code: 85354-9, unit: mm[Hg], systolic: 127, diastolic: 79. Source: evt-004.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-005",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-005",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-005"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-002"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-09-08T09:15:00+07:00",
+        "valueQuantity": {
+          "value": 103,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-09-08T09:15:00+07:00. encounter: evt-002, status: final, code: 2339-0, unit: mg/dL, value: 103. Source: evt-005.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/evt-006",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "evt-006",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-006"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "status": "finished",
+        "period": {
+          "start": "2026-10-13T09:00:00+07:00"
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Encounter for demo-01 on 2026-10-13T09:00:00+07:00. status: finished, visit_class: AMB. Source: evt-006.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Condition/evt-007",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "evt-007",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-007"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-006"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "I10",
+              "display": "Essential (primary) hypertension"
+            }
+          ]
+        },
+        "recordedDate": "2026-10-13T09:05:00+07:00",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Condition for demo-01 on 2026-10-13T09:05:00+07:00. encounter: evt-006, code: I10. Source: evt-007.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-008",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-008",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-008"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-006"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-10-13T09:10:00+07:00",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 126,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 78,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-10-13T09:10:00+07:00. encounter: evt-006, status: final, code: 85354-9, unit: mm[Hg], systolic: 126, diastolic: 78. Source: evt-008.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-009",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-009",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-009"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-006"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-10-13T09:15:00+07:00",
+        "valueQuantity": {
+          "value": 102,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-10-13T09:15:00+07:00. encounter: evt-006, status: final, code: 2339-0, unit: mg/dL, value: 102. Source: evt-009.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-010",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-010",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-010"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-01"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-006"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00+07:00",
+        "valueQuantity": {
+          "value": 103,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-10-13T09:20:00+07:00. encounter: evt-006, status: final, code: 2339-0, unit: mg/dL, value: 103. Source: evt-010.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Patient/demo-02",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "demo-02",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-011"
+          }
+        ],
+        "name": [
+          {
+            "text": "Participant 02"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Patient for demo-02 on 2026-09-01T08:00:00+07:00. alias: Participant 02. Source: evt-011.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/evt-012",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "evt-012",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-012"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "status": "finished",
+        "period": {
+          "start": "2026-09-08T09:00:00+07:00"
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Encounter for demo-02 on 2026-09-08T09:00:00+07:00. status: finished, visit_class: AMB. Source: evt-012.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Condition/evt-013",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "evt-013",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-013"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-012"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ]
+        },
+        "recordedDate": "2026-09-08T09:05:00+07:00",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Condition for demo-02 on 2026-09-08T09:05:00+07:00. encounter: evt-012, code: E11.9. Source: evt-013.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-014",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-014",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-014"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-012"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-09-08T09:10:00+07:00",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 130,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 80,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-02 on 2026-09-08T09:10:00+07:00. encounter: evt-012, status: final, code: 85354-9, unit: mm[Hg], systolic: 130, diastolic: 80. Source: evt-014.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-015",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-015",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-015"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-012"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-09-08T09:15:00+07:00",
+        "valueQuantity": {
+          "value": 110,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-02 on 2026-09-08T09:15:00+07:00. encounter: evt-012, status: final, code: 2339-0, unit: mg/dL, value: 110. Source: evt-015.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/evt-016",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "evt-016",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-016"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "status": "finished",
+        "period": {
+          "start": "2026-10-13T09:00:00+07:00"
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Encounter for demo-02 on 2026-10-13T09:00:00+07:00. status: finished, visit_class: AMB. Source: evt-016.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Condition/evt-017",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "evt-017",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-017"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-016"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ]
+        },
+        "recordedDate": "2026-10-13T09:05:00+07:00",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Condition for demo-02 on 2026-10-13T09:05:00+07:00. encounter: evt-016, code: E11.9. Source: evt-017.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-018",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-018",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-018"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-016"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-10-13T09:10:00+07:00",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 129,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 79,
+              "unit": "mm[Hg]",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-02 on 2026-10-13T09:10:00+07:00. encounter: evt-016, status: final, code: 85354-9, unit: mm[Hg], systolic: 129, diastolic: 79. Source: evt-018.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-019",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-019",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-019"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-016"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-10-13T09:15:00+07:00",
+        "valueQuantity": {
+          "value": 109,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-02 on 2026-10-13T09:15:00+07:00. encounter: evt-016, status: final, code: 2339-0, unit: mg/dL, value: 109. Source: evt-019.</p></div>"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/evt-020",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "evt-020",
+        "identifier": [
+          {
+            "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+            "value": "evt-020"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/demo-02"
+        },
+        "encounter": {
+          "reference": "Encounter/evt-016"
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-10-13T09:20:00+07:00",
+        "valueQuantity": {
+          "value": 110,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-02 on 2026-10-13T09:20:00+07:00. encounter: evt-016, status: final, code: 2339-0, unit: mg/dL, value: 110. Source: evt-020.</p></div>"
+        }
+      }
+    }
+  ]
+}

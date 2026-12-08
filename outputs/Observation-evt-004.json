@@ -1,0 +1,78 @@
+{
+  "resourceType": "Observation",
+  "id": "evt-004",
+  "identifier": [
+    {
+      "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+      "value": "evt-004"
+    }
+  ],
+  "subject": {
+    "reference": "Patient/demo-01"
+  },
+  "encounter": {
+    "reference": "Encounter/evt-002"
+  },
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "85354-9",
+        "display": "Blood pressure panel with all children optional"
+      }
+    ]
+  },
+  "effectiveDateTime": "2026-09-08T09:10:00+07:00",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        }
+      ]
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 127,
+        "unit": "mm[Hg]",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 79,
+        "unit": "mm[Hg]",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      }
+    }
+  ],
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Observation for demo-01 on 2026-09-08T09:10:00+07:00. encounter: evt-002, status: final, code: 85354-9, unit: mm[Hg], systolic: 127, diastolic: 79. Source: evt-004.</p></div>"
+  }
+}

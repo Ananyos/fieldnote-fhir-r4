@@ -1,0 +1,30 @@
+{
+  "resourceType": "Condition",
+  "id": "evt-013",
+  "identifier": [
+    {
+      "system": "urn:uuid:d33218ce-1027-459d-8bb4-003237efd32c",
+      "value": "evt-013"
+    }
+  ],
+  "subject": {
+    "reference": "Patient/demo-02"
+  },
+  "encounter": {
+    "reference": "Encounter/evt-012"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10",
+        "code": "E11.9",
+        "display": "Type 2 diabetes mellitus without complications"
+      }
+    ]
+  },
+  "recordedDate": "2026-09-08T09:05:00+07:00",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Condition for demo-02 on 2026-09-08T09:05:00+07:00. encounter: evt-012, code: E11.9. Source: evt-013.</p></div>"
+  }
+}

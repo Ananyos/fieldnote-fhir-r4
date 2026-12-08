@@ -1,0 +1,354 @@
+[
+  {
+    "event_uid": "evt-001",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-09-01T08:00:00+07:00",
+    "recorded_at": "2026-09-01T08:00:00+07:00",
+    "resource_type": "Patient",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "alias": "Participant 01"
+    }
+  },
+  {
+    "event_uid": "evt-002",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-09-08T09:00:00+07:00",
+    "recorded_at": "2026-09-08T09:00:00+07:00",
+    "resource_type": "Encounter",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "status": "finished",
+      "visit_class": "AMB"
+    }
+  },
+  {
+    "event_uid": "evt-003",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-09-08T09:05:00+07:00",
+    "recorded_at": "2026-09-08T09:05:00+07:00",
+    "resource_type": "Condition",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-002",
+      "code": "I10"
+    }
+  },
+  {
+    "event_uid": "evt-004",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-09-08T09:10:00+07:00",
+    "recorded_at": "2026-09-08T09:10:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-002",
+      "status": "final",
+      "code": "85354-9",
+      "unit": "mm[Hg]",
+      "systolic": 127,
+      "diastolic": 79
+    }
+  },
+  {
+    "event_uid": "evt-005",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-09-08T09:15:00+07:00",
+    "recorded_at": "2026-09-08T09:15:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-002",
+      "status": "final",
+      "code": "2339-0",
+      "unit": "mg/dL",
+      "value": 103
+    }
+  },
+  {
+    "event_uid": "evt-006",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-10-13T09:00:00+07:00",
+    "recorded_at": "2026-10-13T09:00:00+07:00",
+    "resource_type": "Encounter",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "status": "finished",
+      "visit_class": "AMB"
+    }
+  },
+  {
+    "event_uid": "evt-007",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-10-13T09:05:00+07:00",
+    "recorded_at": "2026-10-13T09:05:00+07:00",
+    "resource_type": "Condition",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-006",
+      "code": "I10"
+    }
+  },
+  {
+    "event_uid": "evt-008",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-10-13T09:10:00+07:00",
+    "recorded_at": "2026-10-13T09:10:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-006",
+      "status": "final",
+      "code": "85354-9",
+      "unit": "mm[Hg]",
+      "systolic": 126,
+      "diastolic": 78
+    }
+  },
+  {
+    "event_uid": "evt-009",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-10-13T09:15:00+07:00",
+    "recorded_at": "2026-10-13T09:15:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-006",
+      "status": "final",
+      "code": "2339-0",
+      "unit": "mg/dL",
+      "value": 102
+    }
+  },
+  {
+    "event_uid": "evt-010",
+    "person_uid": "demo-01",
+    "occurred_at": "2026-10-13T09:20:00+07:00",
+    "recorded_at": "2026-10-13T09:20:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-006",
+      "status": "final",
+      "code": "2339-0",
+      "unit": "mg/dL",
+      "value": 103
+    }
+  },
+  {
+    "event_uid": "evt-011",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-09-01T08:00:00+07:00",
+    "recorded_at": "2026-09-01T08:00:00+07:00",
+    "resource_type": "Patient",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "alias": "Participant 02"
+    }
+  },
+  {
+    "event_uid": "evt-012",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-09-08T09:00:00+07:00",
+    "recorded_at": "2026-09-08T09:00:00+07:00",
+    "resource_type": "Encounter",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "status": "finished",
+      "visit_class": "AMB"
+    }
+  },
+  {
+    "event_uid": "evt-013",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-09-08T09:05:00+07:00",
+    "recorded_at": "2026-09-08T09:05:00+07:00",
+    "resource_type": "Condition",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-012",
+      "code": "E11.9"
+    }
+  },
+  {
+    "event_uid": "evt-014",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-09-08T09:10:00+07:00",
+    "recorded_at": "2026-09-08T09:10:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-012",
+      "status": "final",
+      "code": "85354-9",
+      "unit": "mm[Hg]",
+      "systolic": 130,
+      "diastolic": 80
+    }
+  },
+  {
+    "event_uid": "evt-015",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-09-08T09:15:00+07:00",
+    "recorded_at": "2026-09-08T09:15:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-012",
+      "status": "final",
+      "code": "2339-0",
+      "unit": "mg/dL",
+      "value": 110
+    }
+  },
+  {
+    "event_uid": "evt-016",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-10-13T09:00:00+07:00",
+    "recorded_at": "2026-10-13T09:00:00+07:00",
+    "resource_type": "Encounter",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "status": "finished",
+      "visit_class": "AMB"
+    }
+  },
+  {
+    "event_uid": "evt-017",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-10-13T09:05:00+07:00",
+    "recorded_at": "2026-10-13T09:05:00+07:00",
+    "resource_type": "Condition",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-016",
+      "code": "E11.9"
+    }
+  },
+  {
+    "event_uid": "evt-018",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-10-13T09:10:00+07:00",
+    "recorded_at": "2026-10-13T09:10:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-016",
+      "status": "final",
+      "code": "85354-9",
+      "unit": "mm[Hg]",
+      "systolic": 129,
+      "diastolic": 79
+    }
+  },
+  {
+    "event_uid": "evt-019",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-10-13T09:15:00+07:00",
+    "recorded_at": "2026-10-13T09:15:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-016",
+      "status": "final",
+      "code": "2339-0",
+      "unit": "mg/dL",
+      "value": 109
+    }
+  },
+  {
+    "event_uid": "evt-020",
+    "person_uid": "demo-02",
+    "occurred_at": "2026-10-13T09:20:00+07:00",
+    "recorded_at": "2026-10-13T09:20:00+07:00",
+    "resource_type": "Observation",
+    "domain": "outpatient",
+    "source": "fictional-outpatient-register",
+    "security": "synthetic",
+    "purpose": "education",
+    "consent": "allow",
+    "payload": {
+      "encounter": "evt-016",
+      "status": "final",
+      "code": "2339-0",
+      "unit": "mg/dL",
+      "value": 110
+    }
+  }
+]

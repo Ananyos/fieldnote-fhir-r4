@@ -1,0 +1,11 @@
+* text=auto
+*.cmd text eol=crlf
+*.py text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf
+# Preserve evidence bytes because the saved validation uses exact SHA-256 hashes.
+*.json -text
+*.pdf binary
+*.png binary
+

@@ -1,0 +1,6 @@
+{
+  "description": "Example client configuration for the local synthetic demonstration",
+  "baseUrl": "http://127.0.0.1:8765/fhir",
+  "headers": {"Authorization": "Bearer local-demo", "X-Purpose": "education"},
+  "exampleSearch": "/Observation?patient=demo-01"
+}
